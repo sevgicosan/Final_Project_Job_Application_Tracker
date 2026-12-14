@@ -1,0 +1,59 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum ApplicationStatus {
+  PRE_APPLICATION
+  APPLIED
+  INITIAL_CALL
+  INTERVIEW
+  OFFER
+  REJECT
+  GHOSTED
+}
+
+model Industry {
+  id        Int       @id @default(autoincrement())
+  name      String    @unique
+  companies Company[]
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+}
+
+model Company {
+  id           Int           @id @default(autoincrement())
+  name         String        @unique
+  logoUrl      String?
+  webpageUrl   String?
+  industryId   Int
+  industry     Industry      @relation(fields: [industryId], references: [id])
+  applications Application[]
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+}
+
+model Application {
+  id            Int               @id @default(autoincrement())
+  positionTitle String
+  jobPostUrl    String?
+  status        ApplicationStatus @default(PRE_APPLICATION)
+  companyId     Int
+  company       Company           @relation(fields: [companyId], references: [id])
+  notes         Note[]
+  createdAt     DateTime          @default(now())
+  updatedAt     DateTime          @updatedAt
+}
+
+model Note {
+  id            Int         @id @default(autoincrement())
+  content       String
+  applicationId Int
+  application   Application @relation(fields: [applicationId], references: [id])
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+}

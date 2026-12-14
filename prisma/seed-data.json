@@ -1,0 +1,2956 @@
+{
+ "industries": [
+  {
+   "name": "Aerospace & Drones"
+  },
+  {
+   "name": "Airlines & Travel"
+  },
+  {
+   "name": "Artificial Intelligence"
+  },
+  {
+   "name": "Autonomous Vehicles"
+  },
+  {
+   "name": "Consulting & Professional Services"
+  },
+  {
+   "name": "Consumer Electronics & Media"
+  },
+  {
+   "name": "E-commerce & Retail"
+  },
+  {
+   "name": "Electric Vehicles & Automotive"
+  },
+  {
+   "name": "Energy & Clean Tech"
+  },
+  {
+   "name": "Finance & Fintech"
+  },
+  {
+   "name": "Hardware & Electronics Manufacturing"
+  },
+  {
+   "name": "Healthcare & Pharma"
+  },
+  {
+   "name": "Manufacturing & Industrial"
+  },
+  {
+   "name": "Robotics & Automation"
+  },
+  {
+   "name": "Semiconductors & Equipment"
+  },
+  {
+   "name": "Software & Internet"
+  },
+  {
+   "name": "Telecom"
+  }
+ ],
+ "companies": [
+  {
+   "name": ".monks",
+   "webpageUrl": "https://www.monks.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=monks.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "1X",
+   "webpageUrl": "https://1x.tech",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=1x.tech&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "280 Earth",
+   "webpageUrl": "https://www.280earth.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=280earth.com&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "AMD",
+   "webpageUrl": "https://www.amd.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=amd.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Aceolution",
+   "webpageUrl": "https://www.aceolution.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=aceolution.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Adobe",
+   "webpageUrl": "https://www.adobe.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=adobe.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Also",
+   "webpageUrl": "https://www.also.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=also.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Altera",
+   "webpageUrl": "https://www.altera.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=altera.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Amazon",
+   "webpageUrl": "https://www.amazon.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=amazon.com&sz=256",
+   "industry": "E-commerce & Retail",
+   "websiteVerified": true
+  },
+  {
+   "name": "Ampro ADlink Technology Inc.",
+   "webpageUrl": "https://www.adlinktech.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=adlinktech.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "Analog Devices",
+   "webpageUrl": "https://www.analog.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=analog.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Anthropic",
+   "webpageUrl": "https://www.anthropic.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Antora Energy",
+   "webpageUrl": "https://www.antora.energy",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=antora.energy&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Apollo.io",
+   "webpageUrl": "https://www.apollo.io",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=apollo.io&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Apple",
+   "webpageUrl": "https://www.apple.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=apple.com&sz=256",
+   "industry": "Consumer Electronics & Media",
+   "websiteVerified": true
+  },
+  {
+   "name": "Applied Intuition",
+   "webpageUrl": "https://www.appliedintuition.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=appliedintuition.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Applied Materials",
+   "webpageUrl": "https://www.appliedmaterials.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=appliedmaterials.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Archer",
+   "webpageUrl": "https://www.archer.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=archer.com&sz=256",
+   "industry": "Aerospace & Drones",
+   "websiteVerified": true
+  },
+  {
+   "name": "Astera Labs",
+   "webpageUrl": "https://www.asteralabs.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=asteralabs.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Aurora",
+   "webpageUrl": "https://aurora.tech",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=aurora.tech&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "BYD",
+   "webpageUrl": "https://www.byd.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=byd.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Bedrock",
+   "webpageUrl": "https://www.bedrockrobotics.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=bedrockrobotics.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "BlackRock",
+   "webpageUrl": "https://www.blackrock.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=blackrock.com&sz=256",
+   "industry": "Finance & Fintech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Bloom Energy",
+   "webpageUrl": "https://www.bloomenergy.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=bloomenergy.com&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Bobyard",
+   "webpageUrl": "https://www.bobyard.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=bobyard.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Bolt Graphics",
+   "webpageUrl": "https://www.boltgraphics.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=boltgraphics.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Butcher Power Products",
+   "webpageUrl": "http://butcherpower.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=butcherpower.com&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Cadence",
+   "webpageUrl": "https://www.cadence.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=cadence.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "CarParts.com",
+   "webpageUrl": "https://www.carparts.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=carparts.com&sz=256",
+   "industry": "E-commerce & Retail",
+   "websiteVerified": true
+  },
+  {
+   "name": "Character AI",
+   "webpageUrl": "https://character.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=character.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Charge Robotics",
+   "webpageUrl": "https://www.chargerobotics.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=chargerobotics.com&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "Cinder",
+   "webpageUrl": "https://www.cinder.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=cinder.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Cisco",
+   "webpageUrl": "https://www.cisco.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=cisco.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Coframe",
+   "webpageUrl": "https://www.coframe.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=coframe.com&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Coherent",
+   "webpageUrl": "https://www.coherent.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=coherent.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Collectors",
+   "webpageUrl": "https://www.collectors.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=collectors.com&sz=256",
+   "industry": "E-commerce & Retail",
+   "websiteVerified": true
+  },
+  {
+   "name": "Crusoe",
+   "webpageUrl": "https://www.crusoe.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=crusoe.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Cyngn",
+   "webpageUrl": "https://www.cyngn.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=cyngn.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Czinger",
+   "webpageUrl": "https://czinger.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=czinger.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "DIDI Labs",
+   "webpageUrl": "https://www.didilabs.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=didilabs.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Decagon",
+   "webpageUrl": "https://www.decagon.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=decagon.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Delta",
+   "webpageUrl": "https://www.delta.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=delta.com&sz=256",
+   "industry": "Airlines & Travel",
+   "websiteVerified": true
+  },
+  {
+   "name": "EY",
+   "webpageUrl": "https://www.ey.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ey.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Ema",
+   "webpageUrl": "https://www.ema.co",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=ema.co&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Etched",
+   "webpageUrl": "https://www.etched.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=etched.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Everforth Apex Systems",
+   "webpageUrl": "https://www.apexsystems.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=apexsystems.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Everpure",
+   "webpageUrl": "https://www.purestorage.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=purestorage.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "Figure",
+   "webpageUrl": "https://www.figure.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=figure.ai&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "Flex",
+   "webpageUrl": "https://flex.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=flex.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "Foundation",
+   "webpageUrl": "https://www.foundation.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=foundation.com&sz=256",
+   "industry": "Manufacturing & Industrial",
+   "websiteVerified": true
+  },
+  {
+   "name": "Frontline Wildfire Defense",
+   "webpageUrl": "https://www.frontlinewildfire.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=frontlinewildfire.com&sz=256",
+   "industry": "Manufacturing & Industrial",
+   "websiteVerified": true
+  },
+  {
+   "name": "Goken",
+   "webpageUrl": "https://www.goken.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=goken.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Google",
+   "webpageUrl": "https://www.google.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=google.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "HTC Global Services",
+   "webpageUrl": "https://www.htcinc.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=htcinc.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Happy Robots",
+   "webpageUrl": "https://www.happyrobot.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=happyrobot.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Harbinger",
+   "webpageUrl": "https://www.harbingermotors.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=harbingermotors.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Harvey",
+   "webpageUrl": "https://www.harvey.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=harvey.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Hewlett Packard Enterprise",
+   "webpageUrl": "https://www.hpe.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hpe.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "Hyve Solutions",
+   "webpageUrl": "https://www.hyvesolutions.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=hyvesolutions.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "ITC Infotech",
+   "webpageUrl": "https://www.itcinfotech.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=itcinfotech.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Informatica Brasil",
+   "webpageUrl": "https://www.informatica.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=informatica.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Intuit",
+   "webpageUrl": "https://www.intuit.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=intuit.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Intuitive",
+   "webpageUrl": "https://www.intuitive.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=intuitive.com&sz=256",
+   "industry": "Healthcare & Pharma",
+   "websiteVerified": true
+  },
+  {
+   "name": "Jobot",
+   "webpageUrl": "https://www.jobot.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=jobot.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Joby",
+   "webpageUrl": "https://joby.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=joby.com&sz=256",
+   "industry": "Aerospace & Drones",
+   "websiteVerified": true
+  },
+  {
+   "name": "KLA",
+   "webpageUrl": "https://www.kla.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=kla.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Kodiak AI",
+   "webpageUrl": "https://www.kodiak.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=kodiak.ai&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Kovan Technology Solutions",
+   "webpageUrl": "https://kovan.org",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=kovan.org&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Lam Research",
+   "webpageUrl": "https://www.lamresearch.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=lamresearch.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Lambda",
+   "webpageUrl": "https://lambda.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=lambda.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "LeanTeq",
+   "webpageUrl": "https://www.leanteq.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=leanteq.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Lucid",
+   "webpageUrl": "https://www.lucidmotors.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=lucidmotors.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Mainspring Energy",
+   "webpageUrl": "https://www.mainspringenergy.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=mainspringenergy.com&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Mecka",
+   "webpageUrl": "https://www.mecka.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=mecka.ai&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "Meta",
+   "webpageUrl": "https://www.meta.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=meta.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Micron Technology",
+   "webpageUrl": "https://www.micron.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=micron.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Microsoft",
+   "webpageUrl": "https://www.microsoft.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Mind Robotics",
+   "webpageUrl": "https://www.mindrobotics.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=mindrobotics.com&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "Minted",
+   "webpageUrl": "https://www.minted.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=minted.com&sz=256",
+   "industry": "E-commerce & Retail",
+   "websiteVerified": true
+  },
+  {
+   "name": "Molex",
+   "webpageUrl": "https://www.molex.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=molex.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "Muon Space",
+   "webpageUrl": "https://www.muonspace.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=muonspace.com&sz=256",
+   "industry": "Aerospace & Drones",
+   "websiteVerified": true
+  },
+  {
+   "name": "Mytra",
+   "webpageUrl": "https://www.mytra.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=mytra.com&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "NVIDIA",
+   "webpageUrl": "https://www.nvidia.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=nvidia.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Nextpower",
+   "webpageUrl": "https://www.nextracker.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=nextracker.com&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Nikira Labs",
+   "webpageUrl": "https://www.nikira.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=nikira.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "Nokia",
+   "webpageUrl": "https://www.nokia.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=nokia.com&sz=256",
+   "industry": "Telecom",
+   "websiteVerified": true
+  },
+  {
+   "name": "Nuro",
+   "webpageUrl": "https://www.nuro.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=nuro.ai&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "OSI Engineering",
+   "webpageUrl": "https://www.osiengineering.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=osiengineering.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Oklo",
+   "webpageUrl": "https://oklo.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=oklo.com&sz=256",
+   "industry": "Energy & Clean Tech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Omnivision",
+   "webpageUrl": "https://www.omnivision.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=omnivision.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "OpenAI",
+   "webpageUrl": "https://openai.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=openai.com&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "OpenLight",
+   "webpageUrl": "https://www.openlightphotonics.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=openlightphotonics.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Oracle",
+   "webpageUrl": "https://www.oracle.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=oracle.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Palantir",
+   "webpageUrl": "https://www.palantir.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=palantir.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Paylocity",
+   "webpageUrl": "https://www.paylocity.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=paylocity.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Pebble",
+   "webpageUrl": "https://www.pebblelife.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=pebblelife.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Pinterest",
+   "webpageUrl": "https://www.pinterest.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=pinterest.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Plaid",
+   "webpageUrl": "https://plaid.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=plaid.com&sz=256",
+   "industry": "Finance & Fintech",
+   "websiteVerified": true
+  },
+  {
+   "name": "Porsche",
+   "webpageUrl": "https://www.porsche.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=porsche.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Pronto AI",
+   "webpageUrl": "https://www.pronto.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=pronto.ai&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Qualcomm",
+   "webpageUrl": "https://www.qualcomm.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=qualcomm.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Quanta Manufacturing Fremont",
+   "webpageUrl": "http://www.quantausa.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=quantausa.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "RIS Rx",
+   "webpageUrl": "https://www.risrx.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=risrx.com&sz=256",
+   "industry": "Healthcare & Pharma",
+   "websiteVerified": true
+  },
+  {
+   "name": "Rivian",
+   "webpageUrl": "https://rivian.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=rivian.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Rivian and Volkswagen Group Technologies",
+   "webpageUrl": "https://rivianvw.tech",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=rivianvw.tech&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "STMicroelectronics",
+   "webpageUrl": "https://www.st.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=st.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Salesforce",
+   "webpageUrl": "https://www.salesforce.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=salesforce.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Sandisk",
+   "webpageUrl": "https://www.sandisk.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=sandisk.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Scale AI",
+   "webpageUrl": "https://scale.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=scale.com&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Simbe",
+   "webpageUrl": "https://www.simberobotics.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=simberobotics.com&sz=256",
+   "industry": "Robotics & Automation",
+   "websiteVerified": true
+  },
+  {
+   "name": "Slate Auto",
+   "webpageUrl": "https://slate.auto",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=slate.auto&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Sony",
+   "webpageUrl": "https://www.sony.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=sony.com&sz=256",
+   "industry": "Consumer Electronics & Media",
+   "websiteVerified": true
+  },
+  {
+   "name": "Super Micro Computer",
+   "webpageUrl": "https://www.supermicro.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=supermicro.com&sz=256",
+   "industry": "Hardware & Electronics Manufacturing",
+   "websiteVerified": true
+  },
+  {
+   "name": "TD Thornton",
+   "webpageUrl": "https://www.tdthornton.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=tdthornton.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  },
+  {
+   "name": "Tacit",
+   "webpageUrl": "https://www.tacit.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=tacit.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Tenstorrent",
+   "webpageUrl": "https://www.tenstorrent.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=tenstorrent.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Tesla",
+   "webpageUrl": "https://www.tesla.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=tesla.com&sz=256",
+   "industry": "Electric Vehicles & Automotive",
+   "websiteVerified": true
+  },
+  {
+   "name": "Tessera Labs",
+   "webpageUrl": "https://tesseralabs.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=tesseralabs.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Together AI",
+   "webpageUrl": "https://www.together.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=together.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "Uber",
+   "webpageUrl": "https://www.uber.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=uber.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Unified",
+   "webpageUrl": "https://www.unified.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=unified.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "VAST Data",
+   "webpageUrl": "https://vastdata.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=vastdata.com&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "Veeco",
+   "webpageUrl": "https://www.veeco.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=veeco.com&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "Waymo",
+   "webpageUrl": "https://waymo.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=waymo.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Wayve",
+   "webpageUrl": "https://wayve.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=wayve.ai&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "Zipline",
+   "webpageUrl": "https://www.flyzipline.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=flyzipline.com&sz=256",
+   "industry": "Aerospace & Drones",
+   "websiteVerified": true
+  },
+  {
+   "name": "Zoox",
+   "webpageUrl": "https://zoox.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=zoox.com&sz=256",
+   "industry": "Autonomous Vehicles",
+   "websiteVerified": true
+  },
+  {
+   "name": "abaka.ai",
+   "webpageUrl": "https://abaka.ai",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=abaka.ai&sz=256",
+   "industry": "Artificial Intelligence",
+   "websiteVerified": true
+  },
+  {
+   "name": "griddable.io",
+   "webpageUrl": "https://griddable.io",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=griddable.io&sz=256",
+   "industry": "Software & Internet",
+   "websiteVerified": true
+  },
+  {
+   "name": "semi",
+   "webpageUrl": "https://semi.org",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=semi.org&sz=256",
+   "industry": "Semiconductors & Equipment",
+   "websiteVerified": true
+  },
+  {
+   "name": "talentpluto",
+   "webpageUrl": "https://talentpluto.com",
+   "logoUrl": "https://www.google.com/s2/favicons?domain=talentpluto.com&sz=256",
+   "industry": "Consulting & Professional Services",
+   "websiteVerified": true
+  }
+ ],
+ "applications": [
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Business Analyst, HR Technology",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-03-17",
+   "notes": [
+    "Job ID: R2518330"
+   ]
+  },
+  {
+   "company": "KLA",
+   "positionTitle": "Product Release Manager",
+   "jobPostUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/New-Product-Introduction-Project-Manager_2634969?bid=370&source=Job_Board_LinkedIn",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-17",
+   "notes": [
+    "Manny",
+    "Job ID: 2634969"
+   ]
+  },
+  {
+   "company": "Muon Space",
+   "positionTitle": "Technical Project Manager, Ground Software",
+   "jobPostUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5060298007?gh_src=7d87c1787us",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-17",
+   "notes": [
+    "John Doe"
+   ]
+  },
+  {
+   "company": "OSI Engineering",
+   "positionTitle": "Technical Project Manager, NPI",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4213936404/",
+   "status": "REJECT",
+   "date": "2026-04-17",
+   "notes": [
+    "LinkedIn application"
+   ]
+  },
+  {
+   "company": "Applied Intuition",
+   "positionTitle": "Project Manager, Engineering Ops",
+   "jobPostUrl": "https://job-boards.greenhouse.io/appliedintuition/jobs/4661670005?gh_jid=4661670005&source=LinkedIn",
+   "status": "INITIAL_CALL",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "Minted",
+   "positionTitle": "Technical Project Manager",
+   "jobPostUrl": "https://jobs.lever.co/minted/e6930df2-3e50-4964-b560-4db4c3c760a8/apply?source=LinkedIn",
+   "status": "APPLIED",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "semi",
+   "positionTitle": "Sr. Program Manager, Tech Platforms & Program Delivery",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "Intuit",
+   "positionTitle": "Principal Project Manager",
+   "jobPostUrl": "https://jobs.intuit.com/job/-/-/27595/93438425488?cid=pjob_li_click_us_other-fy26_cn_text_job_int-tm&p_sid=NRtKySb&p_uid=cm962QTlP6&ss=paid&utm_campaign=&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slots+(intuit)",
+   "status": "APPLIED",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "Tessera Labs",
+   "positionTitle": "Technical Project Manager - Oracle",
+   "jobPostUrl": "https://jobs.ashbyhq.com/tessera-labs/2d5b1df1-632f-4f51-8b6e-2db0a5b45543?utm_source=gVAve8bk7l&src=LinkedIn",
+   "status": "REJECT",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "TD Thornton",
+   "positionTitle": "Project Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4397293758/",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "Jobot",
+   "positionTitle": "Project Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4399330439/?trk=flagship3_job_home_savedjobs&refId=1b081b5b-92e5-430b-bc43-ade7f9a9c0eb&trackingId=ZLDFg%2BtdRCuiJ55MJHhWsg%3D%3D",
+   "status": "REJECT",
+   "date": "2026-04-17",
+   "notes": [
+    "Jack Doe"
+   ]
+  },
+  {
+   "company": "Oracle",
+   "positionTitle": "Technical Project Manager",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-04-17",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Project Manager - Wafer Operations",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-04-17",
+   "notes": [
+    "Job ID: R2615397"
+   ]
+  },
+  {
+   "company": "Super Micro Computer",
+   "positionTitle": "Project Manager",
+   "jobPostUrl": "https://jobs.supermicro.com/job/San-Jose-Project-Manager-Cali/1370790500/?utm_source=LINKEDIN&utm_medium=referrer&LinkedIn%20Job%20Slots=utm_source=linkedinjobpostings",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-21",
+   "notes": [
+    "<redacted for privacy>",
+    "Job ID: 28374"
+   ]
+  },
+  {
+   "company": "Intuitive",
+   "positionTitle": "Supply Chain Project Manager",
+   "jobPostUrl": "https://careers.intuitive.com/en/jobs/744000114431137/JOB209529/supply-chain-project-manager/?source=linkedin&src=LinkedIn&trid=undefined",
+   "status": "OFFER",
+   "date": "2026-04-21",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Product Line Manager",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790315555958?domain=appliedmaterials.com&hl=en",
+   "status": "INTERVIEW",
+   "date": "2026-04-21",
+   "notes": [
+    "Jack Doe 2",
+    "Job ID: R2617892"
+   ]
+  },
+  {
+   "company": "Microsoft",
+   "positionTitle": "Technical Program Manager - Generalist (AI/ML)",
+   "jobPostUrl": "https://apply.careers.microsoft.com/careers/job/1970393556637655?utm_source=mai_linkedin&domain=microsoft.com&source=LinkedIn",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-21",
+   "notes": [
+    "Job ID: 200012533"
+   ]
+  },
+  {
+   "company": "Flex",
+   "positionTitle": "Technical Program Manager WD217075",
+   "jobPostUrl": "https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/USA-CA-Milpitas/Technical-Program-Manager_WD217075/apply/applyManually?source=LinkedIn_Slots",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-21",
+   "notes": []
+  },
+  {
+   "company": "Zoox",
+   "positionTitle": "Technical Program Manager - Release Management",
+   "jobPostUrl": "https://jobs.lever.co/zoox/9db0172d-df26-4ff1-b5c4-07c2d6be5fde/apply?source=LinkedIn",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-21",
+   "notes": []
+  },
+  {
+   "company": "Applied Intuition",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://job-boards.greenhouse.io/appliedintuition/jobs/4664505005?gh_jid=4664505005",
+   "status": "APPLIED",
+   "date": "2026-04-21",
+   "notes": []
+  },
+  {
+   "company": "Adobe",
+   "positionTitle": "Business Process Analyst 3",
+   "jobPostUrl": "https://careers.adobe.com/us/en/job/ADOBUSR164771EXTERNALENUS/Business-Process-Analyst-3?utm_source=linkedin&utm_medium=phenom-feeds&source=LinkedIn",
+   "status": "APPLIED",
+   "date": "2026-04-21",
+   "notes": []
+  },
+  {
+   "company": "Quanta Manufacturing Fremont",
+   "positionTitle": "Project Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4376431573/",
+   "status": "OFFER",
+   "date": "2026-04-21",
+   "notes": []
+  },
+  {
+   "company": "KLA",
+   "positionTitle": "Engineering Project Manager",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-04-21",
+   "notes": [
+    "Job ID: 2529195"
+   ]
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Project Manager, Quantum Technology",
+   "jobPostUrl": "https://jobs.appliedmaterials.com/job/-/-/95/93486315088?p_sid=5QaJuQb&p_uid=sxmd1curl0&ss=paid&utm_campaign=all+jobs&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted&gad_source=7&dclid=CJ7B3_r9_5MDFbib7gEdi-gndQ",
+   "status": "PRE_APPLICATION",
+   "date": "2026-04-21",
+   "notes": [
+    "Job ID: R2616582"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Project Engineer 2",
+   "jobPostUrl": "https://careers.lamresearch.com/careers/job/1099552674648?domain=lamresearch.com&hl=en",
+   "status": "OFFER",
+   "date": "2026-04-23",
+   "notes": [
+    "Daniel Doe"
+   ]
+  },
+  {
+   "company": "Cinder",
+   "positionTitle": "Technical Program Manager - Systems Engineering",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4401806373/",
+   "status": "APPLIED",
+   "date": "2026-04-23",
+   "notes": [
+    "Jane Doe"
+   ]
+  },
+  {
+   "company": "Amazon",
+   "positionTitle": "Project Manager, GEMS, NA Startup",
+   "jobPostUrl": "https://www.amazon.jobs/en/jobs/3139862/project-manager-gems-na-startup?cmpid=SPLICX0248M&utm_source=linkedin.com&utm_campaign=cxro&utm_medium=social_media&utm_content=job_posting&ss=paid",
+   "status": "REJECT",
+   "date": "2026-04-23",
+   "notes": []
+  },
+  {
+   "company": "1X",
+   "positionTitle": "Production Controller, Manufacturing Operations",
+   "jobPostUrl": "https://1x.recruitee.com/o/production-controller",
+   "status": "REJECT",
+   "date": "2026-04-23",
+   "notes": []
+  },
+  {
+   "company": "Zoox",
+   "positionTitle": "Operations Program Manager, Advanced Hardware Manufacturing",
+   "jobPostUrl": "https://jobs.lever.co/zoox/896c8fac-52f9-4db3-a8f6-521041d254be",
+   "status": "REJECT",
+   "date": "2026-04-23",
+   "notes": []
+  },
+  {
+   "company": "Bloom Energy",
+   "positionTitle": "Project Manager, Customer Installations Group - West Coast",
+   "jobPostUrl": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/Project-Manager--Customer-Installations-Group_JR-19683",
+   "status": "OFFER",
+   "date": "2026-04-23",
+   "notes": []
+  },
+  {
+   "company": "NVIDIA",
+   "positionTitle": "Sourcing Data Analyst",
+   "jobPostUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Sourcing-Data-Analyst_JR2016583-1",
+   "status": "INTERVIEW",
+   "date": "2026-04-28",
+   "notes": []
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Program/Project Manager 4",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-05-02",
+   "notes": [
+    "Job ID: 197489"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Business Operations Analyst 4",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-05-02",
+   "notes": [
+    "Job ID: 197698"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Business Systems Analyst 5",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-05-02",
+   "notes": [
+    "Job ID: 196789"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Technical Program Manager 4",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-05-02",
+   "notes": [
+    "Job ID: 198354"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Technical Program Manager 5",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-05-02",
+   "notes": [
+    "Job ID: 196993"
+   ]
+  },
+  {
+   "company": "Bedrock",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-05-02",
+   "notes": []
+  },
+  {
+   "company": "Tacit",
+   "positionTitle": "Hardware Technical Program Manager",
+   "jobPostUrl": "https://jobs.ashbyhq.com/tacit/fe1ed580-35b4-45d0-8057-ed6905bbbcd0",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-02",
+   "notes": []
+  },
+  {
+   "company": "Also",
+   "positionTitle": "Technical Program Manager, Hardware Platform",
+   "jobPostUrl": "https://jobs.ashbyhq.com/Ridealso/36100d9f-ed6d-408b-b260-1d73c5c30e78?src=LinkedIn",
+   "status": "GHOSTED",
+   "date": "2026-05-02",
+   "notes": []
+  },
+  {
+   "company": "Foundation",
+   "positionTitle": "Technical Program Manager – Factory Launch",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4403692699/",
+   "status": "GHOSTED",
+   "date": "2026-05-02",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "PDP Technical Project/Program Manager V",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790315480319?domain=appliedmaterials.com&hl=en",
+   "status": "APPLIED",
+   "date": "2026-05-02",
+   "notes": [
+    "<redacted for privacy>",
+    "Job ID: R2617225"
+   ]
+  },
+  {
+   "company": "Figure",
+   "positionTitle": "NPI Engineer",
+   "jobPostUrl": "https://job-boards.greenhouse.io/figureai/jobs/4627386006",
+   "status": "REJECT",
+   "date": "2026-05-04",
+   "notes": []
+  },
+  {
+   "company": "Figure",
+   "positionTitle": "Engineering Program Manager, Electronics",
+   "jobPostUrl": "https://job-boards.greenhouse.io/figureai/jobs/4678046006?source=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-05-04",
+   "notes": []
+  },
+  {
+   "company": "Character AI",
+   "positionTitle": "Technical Program Manager, AI Infrastructure",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-05-04",
+   "notes": []
+  },
+  {
+   "company": "Character AI",
+   "positionTitle": "Product Manager, Core Product",
+   "jobPostUrl": "https://jobs.ashbyhq.com/character/5aa34edd-33b0-4e46-b8ff-439b42704ccf?utm_source=da9fa8c5",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-04",
+   "notes": []
+  },
+  {
+   "company": "OpenAI",
+   "positionTitle": "Product Lifecycle Manager",
+   "jobPostUrl": "https://jobs.ashbyhq.com/openai/884faf1b-32e5-4ed3-9355-2af496f603be",
+   "status": "APPLIED",
+   "date": "2026-05-06",
+   "notes": []
+  },
+  {
+   "company": "Paylocity",
+   "positionTitle": "Program Manager (Product & Tech)",
+   "jobPostUrl": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/44350",
+   "status": "APPLIED",
+   "date": "2026-05-06",
+   "notes": []
+  },
+  {
+   "company": "OpenAI",
+   "positionTitle": "Program Manager, Partner Operations",
+   "jobPostUrl": "https://jobs.ashbyhq.com/openai/a4d772fc-1c97-43fd-8241-5e5afdc0ef51?utm_source=8lvZy0eqYJ",
+   "status": "GHOSTED",
+   "date": "2026-05-06",
+   "notes": []
+  },
+  {
+   "company": "Scale AI",
+   "positionTitle": "Product Manager, Gen AI",
+   "jobPostUrl": "https://job-boards.greenhouse.io/scaleai/jobs/4675842005?gh_src=acad35425us",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-06",
+   "notes": []
+  },
+  {
+   "company": "Ema",
+   "positionTitle": "Product Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4410786944/",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-06",
+   "notes": [
+    "Waiting Clara Doe"
+   ]
+  },
+  {
+   "company": "Anthropic",
+   "positionTitle": "Technical Program Manager, Launches",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4407988776/",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-06",
+   "notes": [
+    "Waiting Lizzy Doe"
+   ]
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Program Manager – Central Operations",
+   "jobPostUrl": "https://jobs.appliedmaterials.com/job/-/-/95/92370669312?p_sid=lH658hb&p_uid=FanJV1UyzO&ss=paid&utm_campaign=project_program_management_us&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted&gad_source=7&dclid=CN7ln5fopZQDFbMD2wEdBbsQkg",
+   "status": "INTERVIEW",
+   "date": "2026-05-06",
+   "notes": [
+    "Job ID: R2613689"
+   ]
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Hardware Product Launch Manager, Home and Health",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-06",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Non Technical Project/Program Management",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-05-06",
+   "notes": []
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Project Engineer 3",
+   "jobPostUrl": "https://careers.lamresearch.com/careers/job/1099552836950?domain=lamresearch.com&hl=en",
+   "status": "GHOSTED",
+   "date": "2026-05-11",
+   "notes": []
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Technical Program Manager II, Deployment Operations, Cloud Supply Chain - Sunnyvale",
+   "jobPostUrl": "https://www.google.com/about/careers/applications/",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-11",
+   "notes": []
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Program Manager II, NPI Operations, Cloud Machine Learning - Sunnyvale",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-05-11",
+   "notes": []
+  },
+  {
+   "company": "Anthropic",
+   "positionTitle": "Technical Program Manager, Launches",
+   "jobPostUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5208193008?gh_src=LinkedIn",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-11",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Project/Program Manager",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790314623726?domain=appliedmaterials.com&hl=en",
+   "status": "GHOSTED",
+   "date": "2026-05-11",
+   "notes": [
+    "Job ID: R2613275"
+   ]
+  },
+  {
+   "company": "Unified",
+   "positionTitle": "Product Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4388359776",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-12",
+   "notes": []
+  },
+  {
+   "company": "Unified",
+   "positionTitle": "Manager, Business Operations",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4346558460",
+   "status": "REJECT",
+   "date": "2026-05-12",
+   "notes": []
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Service NPI",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/254809?source=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-05-12",
+   "notes": [
+    "Job ID: 254809"
+   ]
+  },
+  {
+   "company": "Nuro",
+   "positionTitle": "Program Manager, Eval Operations",
+   "jobPostUrl": "https://www.nuro.ai/careersitem?gh_jid=7838576&gh_src=bcd22a501us",
+   "status": "OFFER",
+   "date": "2026-05-12",
+   "notes": []
+  },
+  {
+   "company": "Figure",
+   "positionTitle": "Data Quality Analyst",
+   "jobPostUrl": "https://job-boards.greenhouse.io/figureai/jobs/4590702006",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-17",
+   "notes": []
+  },
+  {
+   "company": "Palantir",
+   "positionTitle": "Systems Engineer - Business Systems",
+   "jobPostUrl": "https://jobs.lever.co/palantir/e1d6117e-2ee0-4cf6-8040-256c3009389f/apply?lever-source=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-05-17",
+   "notes": []
+  },
+  {
+   "company": "Together AI",
+   "positionTitle": "Junior Technical Program Manager — Infrastructure Operations",
+   "jobPostUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5139762007?gh_src=fbe3b70a7us",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-19",
+   "notes": []
+  },
+  {
+   "company": "Aurora",
+   "positionTitle": "Supply Chain Process & Analytics Manager",
+   "jobPostUrl": "https://aurora.tech/careers/8406966002?gh_src=b6049de52us",
+   "status": "OFFER",
+   "date": "2026-05-20",
+   "notes": []
+  },
+  {
+   "company": "Coframe",
+   "positionTitle": "Product Engineer / Product Manager",
+   "jobPostUrl": "https://jobs.ashbyhq.com/Coframe/81984673-a150-476a-afa1-e6bbc11594ff?utm_source=PK32MdZB87",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-20",
+   "notes": []
+  },
+  {
+   "company": "Nikira Labs",
+   "positionTitle": "Manufacturing Engineer",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4415730098",
+   "status": "GHOSTED",
+   "date": "2026-05-21",
+   "notes": []
+  },
+  {
+   "company": "RIS Rx",
+   "positionTitle": "Operations Manager - Process Automation",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4404225721",
+   "status": "REJECT",
+   "date": "2026-05-21",
+   "notes": []
+  },
+  {
+   "company": "Porsche",
+   "positionTitle": "Complete Vehicle - Analyst",
+   "jobPostUrl": "https://career5.successfactors.eu/portalcareer",
+   "status": "OFFER",
+   "date": "2026-05-21",
+   "notes": []
+  },
+  {
+   "company": "Omnivision",
+   "positionTitle": "Product Engineer",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-05-21",
+   "notes": []
+  },
+  {
+   "company": "Collectors",
+   "positionTitle": "Operations Analyst",
+   "jobPostUrl": "https://collectorsuniverse.wd1.myworkdayjobs.com/en-US/collectors/job/Operations-Analyst_JR104986",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-21",
+   "notes": [
+    "Job ID: JR104986"
+   ]
+  },
+  {
+   "company": "Together AI",
+   "positionTitle": "Junior Technical Program Manager — Infrastructure Operations",
+   "jobPostUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5139762007",
+   "status": "OFFER",
+   "date": "2026-05-23",
+   "notes": []
+  },
+  {
+   "company": ".monks",
+   "positionTitle": "Business Analyst",
+   "jobPostUrl": "https://www.monks.com/careers/cupertino/tech-services/business-analyst?gh_src=a9b949034us",
+   "status": "APPLIED",
+   "date": "2026-05-26",
+   "notes": []
+  },
+  {
+   "company": "abaka.ai",
+   "positionTitle": "Project Manager",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-05-26",
+   "notes": []
+  },
+  {
+   "company": "Zoox",
+   "positionTitle": "Supply Chain Program Manager",
+   "jobPostUrl": "https://jobs.lever.co/zoox/6fd52e5d-88ca-48df-a1af-463b9db66b74/apply",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-26",
+   "notes": []
+  },
+  {
+   "company": "280 Earth",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4418292561",
+   "status": "PRE_APPLICATION",
+   "date": "2026-05-26",
+   "notes": []
+  },
+  {
+   "company": "Apollo.io",
+   "positionTitle": "Lifecycle Specialist, Digital Success & Expansion",
+   "jobPostUrl": "https://job-boards.greenhouse.io/apolloio/jobs/6000326004",
+   "status": "REJECT",
+   "date": "2026-05-26",
+   "notes": []
+  },
+  {
+   "company": "NVIDIA",
+   "positionTitle": "Boards Supply Planner",
+   "jobPostUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Boards-Supply-Planner_JR2016686",
+   "status": "APPLIED",
+   "date": "2026-05-26",
+   "notes": [
+    "Job ID: JR2016686"
+   ]
+  },
+  {
+   "company": "NVIDIA",
+   "positionTitle": "Product Program Manager",
+   "jobPostUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Program-Manager_JR2015176?shared_id=NGE3YjEyM2EtNDA0Yy00YTBkLWE2MGUtYzM3N2IzZjc0ZDY5",
+   "status": "GHOSTED",
+   "date": "2026-05-28",
+   "notes": [
+    "Job ID: JR2015176"
+   ]
+  },
+  {
+   "company": "VAST Data",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://job-boards.greenhouse.io/vast/jobs/4658783006?gh_jid=4658783006",
+   "status": "INITIAL_CALL",
+   "date": "2026-05-29",
+   "notes": []
+  },
+  {
+   "company": "ITC Infotech",
+   "positionTitle": "PLM Project Manager - Also.",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-06-04",
+   "notes": []
+  },
+  {
+   "company": "STMicroelectronics",
+   "positionTitle": "Customer Service Representative Intern",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-06-04",
+   "notes": []
+  },
+  {
+   "company": "Salesforce",
+   "positionTitle": "Business Analyst",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "Frontline Wildfire Defense",
+   "positionTitle": "Supply Chain Data Analyst",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4424943255/",
+   "status": "GHOSTED",
+   "date": "2026-06-06",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "CarParts.com",
+   "positionTitle": "Business Analyst",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4424759051/",
+   "status": "PRE_APPLICATION",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "Decagon",
+   "positionTitle": "Product Operations Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4366701737/",
+   "status": "INTERVIEW",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "Harvey",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "Everpure",
+   "positionTitle": "Unknown",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-06-06",
+   "notes": [
+    "Position title was blank in spreadsheet"
+   ]
+  },
+  {
+   "company": "Informatica Brasil",
+   "positionTitle": "Business Analyst",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "LeanTeq",
+   "positionTitle": "Production Planner",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "griddable.io",
+   "positionTitle": "Business Analyst",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "Butcher Power Products",
+   "positionTitle": "Project Manager - Manufacturing",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-06-06",
+   "notes": []
+  },
+  {
+   "company": "AMD",
+   "positionTitle": "Business Operations Analyst & Project Manager",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-06-11",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Project/Program Management",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-06-11",
+   "notes": []
+  },
+  {
+   "company": "Happy Robots",
+   "positionTitle": "Product Operations Engineer",
+   "jobPostUrl": "https://jobs.ashbyhq.com/happyrobot.ai/4768c3cb-9a60-40d9-8704-3fa8b5042553?src=Linkedin",
+   "status": "APPLIED",
+   "date": "2026-06-22",
+   "notes": []
+  },
+  {
+   "company": "OpenAI",
+   "positionTitle": "Product Engagement Specialist",
+   "jobPostUrl": "https://jobs.ashbyhq.com/openai/eb14c790-04db-4415-952c-0a237afc90d8?utm_source=8Jq3QyqAGm&source=LinkedIn",
+   "status": "REJECT",
+   "date": "2026-06-22",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Crusoe",
+   "positionTitle": "Business Operations Specialist",
+   "jobPostUrl": "https://jobs.ashbyhq.com/Crusoe/00172843-a8e2-489d-af46-b5b51cc2cc13",
+   "status": "INITIAL_CALL",
+   "date": "2026-06-22",
+   "notes": []
+  },
+  {
+   "company": "Mytra",
+   "positionTitle": "Senior PLM Specialist",
+   "jobPostUrl": "https://ats.rippling.com/mytra/jobs/565fd933-ce99-4212-b31f-e96ea94f6374?jobSite=LinkedIn",
+   "status": "REJECT",
+   "date": "2026-06-22",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "PLM II - Product Change Management",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-06-22",
+   "notes": []
+  },
+  {
+   "company": "KLA",
+   "positionTitle": "Engineering Change Order (ECO) Analyst (Enovia|PLM|ERP|MES|SAP)",
+   "jobPostUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Configuration-Analyst_2633863",
+   "status": "REJECT",
+   "date": "2026-06-23",
+   "notes": [
+    "Job ID: 2633863"
+   ]
+  },
+  {
+   "company": "KLA",
+   "positionTitle": "Product Release Engineer",
+   "jobPostUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Release-Engineer_2637328?bid=370&source=Job_Board_LinkedIn",
+   "status": "PRE_APPLICATION",
+   "date": "2026-06-23",
+   "notes": [
+    "Job ID: 2637328"
+   ]
+  },
+  {
+   "company": "Pebble",
+   "positionTitle": "Engineering Documentation & PLM Specialist",
+   "jobPostUrl": "https://careers.kula.ai/pebblelife/12400/?applySuccess=true",
+   "status": "OFFER",
+   "date": "2026-06-26",
+   "notes": [
+    "Reached out Junior Doe",
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Technical Program Manager I, Hardware Development, Pixel - United States",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-06-30",
+   "notes": []
+  },
+  {
+   "company": "talentpluto",
+   "positionTitle": "Founding Strategic Project Lead",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-06-30",
+   "notes": [
+    "sent message Bas Doe"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Internship, Launch Engineer, Manufacturing (Fall 2026)",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-06-30",
+   "notes": [
+    "messaged the hiring manager"
+   ]
+  },
+  {
+   "company": "Aceolution",
+   "positionTitle": "Engineering Program Specialist",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-06-30",
+   "notes": [
+    "messaged the hiring manager"
+   ]
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "positionTitle": "Supply Chain Product Lifecycle Program Manager",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-06-30",
+   "notes": []
+  },
+  {
+   "company": "BlackRock",
+   "positionTitle": "Associate, Technical Project Manager",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-06-30",
+   "notes": []
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Test Systems Engineering",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/technical-program-manager-test-systems-engineering-275358",
+   "status": "INTERVIEW",
+   "date": "2026-07-01",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Applied Intuition",
+   "positionTitle": "Technical Program Manager – Tools",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-07-01",
+   "notes": []
+  },
+  {
+   "company": "Sony",
+   "positionTitle": "Sr. Analyst, Product Analytics",
+   "jobPostUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5997211004?gh_src=sgp49gfz4us",
+   "status": "INITIAL_CALL",
+   "date": "2026-07-01",
+   "notes": []
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "NPI Materials Program Manager 2",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-07-02",
+   "notes": [
+    "Guy Doe"
+   ]
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "positionTitle": "Sr. Associate - Program Operations",
+   "jobPostUrl": "https://jobs.ashbyhq.com/rivianvw.tech/c20502d8-98cb-407a-a7b7-c093083fa942",
+   "status": "REJECT",
+   "date": "2026-07-08",
+   "notes": []
+  },
+  {
+   "company": "Oracle",
+   "positionTitle": "Business Analyst 3",
+   "jobPostUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/338620?utm_medium=jobboard&utm_source=LinkedIn",
+   "status": "OFFER",
+   "date": "2026-07-08",
+   "notes": []
+  },
+  {
+   "company": "Wayve",
+   "positionTitle": "Technical Program Manager, Product Planning",
+   "jobPostUrl": "https://wayve.firststage.co/jobs/fxxZg8lYzP/view?source=linkedin.com",
+   "status": "APPLIED",
+   "date": "2026-07-08",
+   "notes": []
+  },
+  {
+   "company": "KLA",
+   "positionTitle": "Technical Project Manager, Engineering Services",
+   "jobPostUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Technical-Project-Manager--Engineering-Services_2638306",
+   "status": "REJECT",
+   "date": "2026-07-08",
+   "notes": []
+  },
+  {
+   "company": "Kovan Technology Solutions",
+   "positionTitle": "PLM Applications Support Engineer",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-07-08",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Uber",
+   "positionTitle": "Program Manager II, Tech - Program Management (Tech)",
+   "jobPostUrl": "https://jobs.uber.com/en/jobs/300136/?utm_medium=jobboard&utm_source=joveo_LinkedIn_Organic&jClickId=57739aeb-fd90-4c9a-9fb5-a5eea3d9afd3",
+   "status": "GHOSTED",
+   "date": "2026-07-08",
+   "notes": []
+  },
+  {
+   "company": "Everforth Apex Systems",
+   "positionTitle": "Project Management - Project Coordinator III",
+   "jobPostUrl": "https://www.apexsystems.com/job/3039239_usa/project-management---project-coordinator-iii",
+   "status": "GHOSTED",
+   "date": "2026-07-08",
+   "notes": [
+    "Job ID: 3039239"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Tesla AI",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/technical-program-manager-tesla-ai-271841",
+   "status": "GHOSTED",
+   "date": "2026-07-09",
+   "notes": [
+    "Recruiter, David Doe, reached out",
+    "Job ID: 271841"
+   ]
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Program/Project Manager",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-07-10",
+   "notes": [
+    "Job ID: R2616725"
+   ]
+  },
+  {
+   "company": "Harbinger",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4409109296/",
+   "status": "APPLIED",
+   "date": "2026-07-11",
+   "notes": []
+  },
+  {
+   "company": "Joby",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-07-17",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Program Manager E3",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-07-17",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Fulfillment NPI Coordinator",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-07-17",
+   "notes": []
+  },
+  {
+   "company": "Cisco",
+   "positionTitle": "Product Lifecycle Project Manager (Req. 2016070)",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-07-20",
+   "notes": []
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Project Manager 4",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-07-21",
+   "notes": []
+  },
+  {
+   "company": "Oracle",
+   "positionTitle": "Resident Regional Manufacturing Leader - M4",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-07-21",
+   "notes": []
+  },
+  {
+   "company": "Goken",
+   "positionTitle": "Technical Program Manager - Vehicle Testing",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-07-21",
+   "notes": []
+  },
+  {
+   "company": "Zoox",
+   "positionTitle": "Release Manager",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-07-22",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Materials Project Management III",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-07-23",
+   "notes": []
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Technical Program Manager III, Platform Enablement, Platforms and Devices - San Jose",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-07-23",
+   "notes": []
+  },
+  {
+   "company": "Qualcomm",
+   "positionTitle": "Program Analyst, Staff - Automotive Chipset - 3094108",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-07-23",
+   "notes": []
+  },
+  {
+   "company": "Altera",
+   "positionTitle": "Product Owner/Business Analyst - EDW & Reporting Solutions-Supply Chain & Finance",
+   "jobPostUrl": "https://altera.wd1.myworkdayjobs.com/en-US/Altera/job/Product-Owner-Business-Analyst---EDW---Reporting-Solutions-Supply-Chain---Finance_R02865",
+   "status": "APPLIED",
+   "date": "2026-07-24",
+   "notes": [
+    "Job ID: R02865"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Product Change Analyst 3",
+   "jobPostUrl": "https://careers.lamresearch.com/careers/job/1099554755325?src=Eightfold",
+   "status": "REJECT",
+   "date": "2026-07-25",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Manufacturing Test Engineering",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/278045?source=LinkedIn&source=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-07-26",
+   "notes": []
+  },
+  {
+   "company": "Qualcomm",
+   "positionTitle": "Project Analyst",
+   "jobPostUrl": "https://qualcomm.wd12.myworkdayjobs.com/en-US/External/job/Project-Analyst_3094318",
+   "status": "INTERVIEW",
+   "date": "2026-07-27",
+   "notes": []
+  },
+  {
+   "company": "Google",
+   "positionTitle": "TPM - Suppl Chain",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-07-30",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Project/Program Management IV",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-07-30",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Project/Program Management III - (E3)",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-07-31",
+   "notes": []
+  },
+  {
+   "company": "BYD",
+   "positionTitle": "Business Program Manager",
+   "jobPostUrl": "https://job-boards.greenhouse.io/byd/jobs/5159620008?gh_src=44qw92em8us",
+   "status": "INITIAL_CALL",
+   "date": "2026-08-06",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Non-Technical Project/Program Management III",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-08-08",
+   "notes": [
+    "Job ID: R2621026"
+   ]
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "TPM",
+   "jobPostUrl": "https://jobs.appliedmaterials.com/job/-/-/95/99102298896?p_sid=JUIrdxb&p_uid=iE8ZPfUME0&soure=rd_linkedin_pj&ss=paid&utm_campaign=all+jobs&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted&gad_source=7&dclid=CMPvsPmznpYDFbiS0QQdPkIVeg",
+   "status": "APPLIED",
+   "date": "2026-09-05",
+   "notes": [
+    "Job ID: R2625926"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Analyst, FP&A Business Operations",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/237333?source=Indeed&source=Indeed&tags=organicjob",
+   "status": "REJECT",
+   "date": "2026-09-21",
+   "notes": [
+    "Job ID: 237333"
+   ]
+  },
+  {
+   "company": "Nokia",
+   "positionTitle": "PDM Administrator",
+   "jobPostUrl": "https://job-boards.greenhouse.io/kodiak/jobs/4385434009/confirmation",
+   "status": "OFFER",
+   "date": "2026-09-22",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Tech Proj/Prg Mgmt",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-09-22",
+   "notes": []
+  },
+  {
+   "company": "Cyngn",
+   "positionTitle": "Senior Program Manager – Release Management",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-09-28",
+   "notes": [
+    "<redacted for privacy>",
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "positionTitle": "Sr. Technical Program Manager",
+   "jobPostUrl": "https://jobs.ashbyhq.com/rivianvw.tech/32d5c712-5c96-4f8c-a850-08e6afc0ca61?utm_source=LinkedInPaid",
+   "status": "REJECT",
+   "date": "2026-09-28",
+   "notes": []
+  },
+  {
+   "company": "Oklo",
+   "positionTitle": "Technical Product Engineer",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-10-02",
+   "notes": []
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Supply Chain Systems Product Manager",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/272610?source=LinkedIn&source=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-10-06",
+   "notes": [
+    "Job ID: 272610"
+   ]
+  },
+  {
+   "company": "Waymo",
+   "positionTitle": "Technical Program Manager, Systems Engineering",
+   "jobPostUrl": "https://careers.withwaymo.com/jobs/technical-program-manager-systems-engineering-mountain-view-california-united-states-san-francisco-85d881eb-e0e7-4752-b1cd-f73075300490#apply",
+   "status": "OFFER",
+   "date": "2026-10-07",
+   "notes": []
+  },
+  {
+   "company": "Meta",
+   "positionTitle": "Product Configuration Analyst",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-10-07",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Productivity Project/Program Manager",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790318268211?domain=appliedmaterials.com",
+   "status": "INITIAL_CALL",
+   "date": "2026-10-13",
+   "notes": [
+    "Job ID: R2627686"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Project Manager, Autonomous Products",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/286488?source=LinkedIn&source=LinkedIn",
+   "status": "APPLIED",
+   "date": "2026-10-13",
+   "notes": [
+    "Job ID: 286488"
+   ]
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Business Operations & Strategy Project Manager II (Santa Clara, CA)",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790317860224?domain=appliedmaterials.com",
+   "status": "APPLIED",
+   "date": "2026-10-13",
+   "notes": [
+    "Job ID: R2625337"
+   ]
+  },
+  {
+   "company": "NVIDIA",
+   "positionTitle": "Demand Planning Analyst",
+   "jobPostUrl": null,
+   "status": "OFFER",
+   "date": "2026-10-14",
+   "notes": []
+  },
+  {
+   "company": "Slate Auto",
+   "positionTitle": "Program Manager, Cost Reduction",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-10-15",
+   "notes": []
+  },
+  {
+   "company": "Analog Devices",
+   "positionTitle": "Associate Supply Chain Analyst",
+   "jobPostUrl": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Associate-Supply-Chain-Analyst_R265317?source=LinkedIn",
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-15",
+   "notes": []
+  },
+  {
+   "company": "Mainspring Energy",
+   "positionTitle": "Senior Product Integration Engineer (CAD)",
+   "jobPostUrl": "https://jobs.lever.co/mainspringenergy/f80e0437-0349-45da-bdd6-83eff9bec4ff",
+   "status": "GHOSTED",
+   "date": "2026-10-16",
+   "notes": [
+    "Job ID: https://freehire.me/jobs/senior-product-integration-engineer-cad-mainspringenergy-ydxnkmm4"
+   ]
+  },
+  {
+   "company": "Mind Robotics",
+   "positionTitle": "Technical Program Manager, Hardware",
+   "jobPostUrl": "https://jobs.ashbyhq.com/mindrobotics/fb8069df-c86b-48c8-b36c-76f6fc3b433d",
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-16",
+   "notes": []
+  },
+  {
+   "company": "Bloom Energy",
+   "positionTitle": "Project Controls Specialist",
+   "jobPostUrl": "https://zapply.jobs/jobs/65896584-d307-4d82-abc6-d06042345278/",
+   "status": "GHOSTED",
+   "date": "2026-10-17",
+   "notes": []
+  },
+  {
+   "company": "NVIDIA",
+   "positionTitle": "Sales Operations Analyst",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-17",
+   "notes": []
+  },
+  {
+   "company": "Apple",
+   "positionTitle": "Module Engineering Project Specialist - 200688498",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-10-19",
+   "notes": []
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Program Manager, Prototype, New Programs Engineering",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/technical-program-manager-service-npi--281584",
+   "status": "REJECT",
+   "date": "2026-10-25",
+   "notes": [
+    "Job ID: 283771"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Optimus",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/277473?source=LinkedIn&source=LinkedIn",
+   "status": "APPLIED",
+   "date": "2026-09-21",
+   "notes": [
+    "Job ID: 277473"
+   ]
+  },
+  {
+   "company": "Nokia",
+   "positionTitle": "Technical Data Manager",
+   "jobPostUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38713?utm_medium=jobshare&src=SNS-102",
+   "status": "GHOSTED",
+   "date": "2026-09-22",
+   "notes": []
+  },
+  {
+   "company": "Kodiak AI",
+   "positionTitle": "Product Operations Specialist",
+   "jobPostUrl": "https://job-boards.greenhouse.io/kodiak/jobs/4385434009",
+   "status": "REJECT",
+   "date": "2026-09-22",
+   "notes": []
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Program Manager II, Supply Chain, Google Cloud",
+   "jobPostUrl": null,
+   "status": "INTERVIEW",
+   "date": "2026-09-22",
+   "notes": []
+  },
+  {
+   "company": "Zipline",
+   "positionTitle": "PLM Systems Analyst",
+   "jobPostUrl": "https://www.zipline.com/open-roles/7802153003?gh_jid=7802153003",
+   "status": "OFFER",
+   "date": "2026-09-23",
+   "notes": []
+  },
+  {
+   "company": "Zipline",
+   "positionTitle": "Technical Release Manager",
+   "jobPostUrl": "http://zipline.com/open-roles/7994680003?gh_jid=7994680003",
+   "status": "PRE_APPLICATION",
+   "date": "2026-09-23",
+   "notes": []
+  },
+  {
+   "company": "Zipline",
+   "positionTitle": "Fleet Configuration & Change Manager",
+   "jobPostUrl": "https://www.zipline.com/open-roles/7824306003?gh_jid=7824306003",
+   "status": "INTERVIEW",
+   "date": "2026-09-23",
+   "notes": []
+  },
+  {
+   "company": "Kodiak AI",
+   "positionTitle": "Product Strategy & Operations Associate",
+   "jobPostUrl": "https://job-boards.greenhouse.io/kodiak/jobs/4418166009",
+   "status": "INTERVIEW",
+   "date": "2026-09-23",
+   "notes": []
+  },
+  {
+   "company": "Etched",
+   "positionTitle": "Platform PLM BOM Analyst",
+   "jobPostUrl": "https://jobs.ashbyhq.com/Etched/9f951aeb-1984-463d-857d-41344e1f56e3?utm_source=LinkedInWrapping",
+   "status": "OFFER",
+   "date": "2026-09-23",
+   "notes": []
+  },
+  {
+   "company": "Molex",
+   "positionTitle": "Change Management Engineer - Optical Solutions",
+   "jobPostUrl": "https://koch.avature.net/en_US/careers/JobDetail/193737?src=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-09-23",
+   "notes": []
+  },
+  {
+   "company": "Zoox",
+   "positionTitle": "Technical Program Manager - System Behavior Analysis",
+   "jobPostUrl": "https://jobs.lever.co/zoox/42bb084b-e5a0-47d7-bdf7-90a24026e4c5",
+   "status": "OFFER",
+   "date": "2026-09-27",
+   "notes": []
+  },
+  {
+   "company": "Mecka",
+   "positionTitle": "Technical Program Manager, Robotic Data & Deliveries",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-09-27",
+   "notes": []
+  },
+  {
+   "company": "Tenstorrent",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://job-boards.greenhouse.io/tenstorrent/jobs/5163445007?gh_src=g2o8o3mc7us",
+   "status": "OFFER",
+   "date": "2026-09-28",
+   "notes": []
+  },
+  {
+   "company": "Charge Robotics",
+   "positionTitle": "Technical Project Manager",
+   "jobPostUrl": "https://jobs.ashbyhq.com/charge-robotics/52a75dd5-643a-4e48-9f79-594c69cc7520?utm_source=6wLV8okjWQ&src=Ashby",
+   "status": "GHOSTED",
+   "date": "2026-09-28",
+   "notes": []
+  },
+  {
+   "company": "Bolt Graphics",
+   "positionTitle": "Principal Master Data Architect & PLM Owner",
+   "jobPostUrl": "https://ats.rippling.com/bolt-graphics/jobs/56a2a322-3a90-4c81-9716-be5715f04a06",
+   "status": "PRE_APPLICATION",
+   "date": "2026-09-28",
+   "notes": []
+  },
+  {
+   "company": "Delta",
+   "positionTitle": "Project Analyst",
+   "jobPostUrl": "https://careers-delta-americas.icims.com/jobs/1391/project-analyst/job?mode=submit_apply",
+   "status": "REJECT",
+   "date": "2026-09-28",
+   "notes": []
+  },
+  {
+   "company": "Astera Labs",
+   "positionTitle": "PLM Change Analyst",
+   "jobPostUrl": "https://job-boards.greenhouse.io/asteralabs/jobs/4737682005?gh_src=7b507ef25us",
+   "status": "REJECT",
+   "date": "2026-10-07",
+   "notes": []
+  },
+  {
+   "company": "HTC Global Services",
+   "positionTitle": "Program Manager – Body-in-White Engineering",
+   "jobPostUrl": "https://www.htcinc.com/job-detail/?jobcode=245450&board=177&board_type=30",
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-13",
+   "notes": []
+  },
+  {
+   "company": "Google",
+   "positionTitle": "Technical Program Manager II, Hardware NPI, Google Cloud",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-10-13",
+   "notes": []
+  },
+  {
+   "company": "Pronto AI",
+   "positionTitle": "Technical Program Manager - New Product Integration",
+   "jobPostUrl": "https://job-boards.greenhouse.io/pronto/jobs/8868485002?gh_src=i0o5fvcw2us",
+   "status": "OFFER",
+   "date": "2026-10-13",
+   "notes": []
+  },
+  {
+   "company": "Bobyard",
+   "positionTitle": "Product Operations Manager",
+   "jobPostUrl": "https://jobs.ashbyhq.com/bobyard/8cd1b6a0-9231-4c66-917f-3f7991ff0f5c?utm_source=LinkedinAutomatedPostings",
+   "status": "GHOSTED",
+   "date": "2026-10-13",
+   "notes": []
+  },
+  {
+   "company": "Waymo",
+   "positionTitle": "Vehicle Package and Integration Lead",
+   "jobPostUrl": "https://careers.withwaymo.com/jobs/vehicle-package-and-integration-lead-mountain-view-california-united-states#apply",
+   "status": "INITIAL_CALL",
+   "date": "2026-10-13",
+   "notes": []
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "Business Operations Analyst 2",
+   "jobPostUrl": "https://careers.lamresearch.com/careers/job/1099556233587?src=Eightfold",
+   "status": "GHOSTED",
+   "date": "2026-10-13",
+   "notes": []
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "CAD PLM Support Engineer",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/cad-plm-support-engineer-284330",
+   "status": "REJECT",
+   "date": "2026-10-15",
+   "notes": [
+    "<redacted for privacy>",
+    "<redacted for privacy>",
+    "Job ID: 284330"
+   ]
+  },
+  {
+   "company": "Simbe",
+   "positionTitle": "Product Data Management Analyst",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-10-15",
+   "notes": []
+  },
+  {
+   "company": "EY",
+   "positionTitle": "SAP - Product Lifecycle Management - PLM - Senior - Consulting - Location OPEN",
+   "jobPostUrl": "https://careers.ey.com/ey/job/Phoenix-SAP-Product-Lifecycle-Management-PLM-Senior-Consulting-Location-OPEN-AZ-85004/1440161133/?feedId=337401&utm_source=LinkedInJobPostings&utm_campaign=j2w_linkedin",
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-15",
+   "notes": [
+    "Job ID: 1746448"
+   ]
+  },
+  {
+   "company": "Cadence",
+   "positionTitle": "Senior, Master Data Management, Systems Analyst",
+   "jobPostUrl": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE-05/Sr-Procurement-Systems-Analyst_R51338?source=LinkedIn",
+   "status": "INITIAL_CALL",
+   "date": "2026-10-15",
+   "notes": [
+    "Job ID: R51338"
+   ]
+  },
+  {
+   "company": "Harbinger",
+   "positionTitle": "NPI Project Manager, Supply Chain",
+   "jobPostUrl": "https://job-boards.greenhouse.io/harbingermotors/jobs/5227949007",
+   "status": "INTERVIEW",
+   "date": "2026-10-15",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Lam Research",
+   "positionTitle": "PLM Solution Consultant",
+   "jobPostUrl": "https://careers.lamresearch.com/careers/job/1099555458713?domain=lamresearch.com",
+   "status": "APPLIED",
+   "date": "2026-10-15",
+   "notes": [
+    "Job ID: 202800"
+   ]
+  },
+  {
+   "company": "Ampro ADlink Technology Inc.",
+   "positionTitle": "Associate Product Manage",
+   "jobPostUrl": "https://ats.rippling.com/ampro-adlink-technology-inc/jobs/9ab2234e-9ff3-4dc3-9c20-285add3a704c?jobSite=LinkedIn",
+   "status": "INTERVIEW",
+   "date": "2026-10-15",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Global Supply Chain Rotational Program, New College Grad- Master's (Santa Clara, CA)",
+   "jobPostUrl": "https://jobs.appliedmaterials.com/job/-/-/95/99789783056?p_sid=OPO3U_b&p_uid=ZyOivJa2cI&soure=rd_linkedin_pj&ss=paid&utm_campaign=all+jobs&utm_content=pj_board&utm_medium=jobad&utm_source=linkedin+slotted",
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-15",
+   "notes": [
+    "Job ID: R2627027"
+   ]
+  },
+  {
+   "company": "Mind Robotics",
+   "positionTitle": "Tools and PLM Engineer",
+   "jobPostUrl": "https://jobs.ashbyhq.com/mindrobotics/9ef82514-902b-4700-8490-51b08048c26b",
+   "status": "REJECT",
+   "date": "2026-10-16",
+   "notes": []
+  },
+  {
+   "company": "Zoox",
+   "positionTitle": "Program Analyst",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-10-16",
+   "notes": []
+  },
+  {
+   "company": "Veeco",
+   "positionTitle": "Program Manager",
+   "jobPostUrl": null,
+   "status": "INITIAL_CALL",
+   "date": "2026-10-16",
+   "notes": []
+  },
+  {
+   "company": "OpenLight",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://careers.kula.ai/openlightphotonics/59380-technical-program-manager/?applySuccess=true",
+   "status": "OFFER",
+   "date": "2026-10-16",
+   "notes": []
+  },
+  {
+   "company": "Antora Energy",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": null,
+   "status": "GHOSTED",
+   "date": "2026-10-16",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Change Management Specialist",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-10-16",
+   "notes": [
+    "Job ID: R2630394"
+   ]
+  },
+  {
+   "company": "Mytra",
+   "positionTitle": "PDM & CAD Specialist",
+   "jobPostUrl": "https://ats.rippling.com/mytra/jobs/e73bed68-d3d8-44d6-8c84-747dac373f2d?jobSite=LinkedIn",
+   "status": "OFFER",
+   "date": "2026-10-17",
+   "notes": [
+    "Follow with Claus Doe",
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "KLA",
+   "positionTitle": "NPI Engineer (ECO Preparation/Submission - Document Control)",
+   "jobPostUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/NPI-Engineer--ECO-Preparation-Submission---Document-Control-_2641987",
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-17",
+   "notes": [
+    "Job ID: 2641987"
+   ]
+  },
+  {
+   "company": "DIDI Labs",
+   "positionTitle": "Technical Program Manager, Autonomy",
+   "jobPostUrl": "https://job-boards.greenhouse.io/didi/jobs/8198295",
+   "status": "GHOSTED",
+   "date": "2026-10-17",
+   "notes": []
+  },
+  {
+   "company": "Lucid",
+   "positionTitle": "Sr. Technical Program Manager, Restraints",
+   "jobPostUrl": null,
+   "status": "REJECT",
+   "date": "2026-10-17",
+   "notes": [
+    "Follow with Janet Die and Paulina Die"
+   ]
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Product Line Management",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790318982062?domain=appliedmaterials.com&utm_campaign=engineering_us&utm_medium=jobad&utm_content=pj_board&utm_source=linkedin%20slotted&p_sid=XoLv9Rb&p_uid=bnV2tEI1in&soure=rd_linkedin_pj&ss=paid",
+   "status": "INITIAL_CALL",
+   "date": "2026-10-19",
+   "notes": [
+    "Follow with Morpheus Doe",
+    "Job ID: R2631330"
+   ]
+  },
+  {
+   "company": "Plaid",
+   "positionTitle": "Product Operations Specialist",
+   "jobPostUrl": "https://jobs.ashbyhq.com/plaid/a063f469-1ec5-44d1-8cc5-1da47a7b8783?utm_source=aZL6JYLDoN&src=linkedin",
+   "status": "GHOSTED",
+   "date": "2026-10-22",
+   "notes": []
+  },
+  {
+   "company": "Coherent",
+   "positionTitle": "Supply Chain Operations Analyst",
+   "jobPostUrl": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2011921/?utm_medium=jobshare&utm_source=External+Job+Share",
+   "status": "REJECT",
+   "date": "2026-10-22",
+   "notes": []
+  },
+  {
+   "company": "Sandisk",
+   "positionTitle": "Business Analyst, Americas Sales",
+   "jobPostUrl": "https://avature.sandisk.com/Careers/JobDetail/Business-Analyst-Americas-Sales/3738",
+   "status": "OFFER",
+   "date": "2026-10-22",
+   "notes": []
+  },
+  {
+   "company": "Lambda",
+   "positionTitle": "Internal Tools & Data Product Analyst",
+   "jobPostUrl": "https://jobs.ashbyhq.com/Lambda/c0116ab6-9ec2-4189-9f07-e9dd284222b6/application",
+   "status": "OFFER",
+   "date": "2026-10-22",
+   "notes": []
+  },
+  {
+   "company": "Czinger",
+   "positionTitle": "Configuration Engineer",
+   "jobPostUrl": null,
+   "status": "APPLIED",
+   "date": "2026-10-23",
+   "notes": [
+    "<redacted for privacy>"
+   ]
+  },
+  {
+   "company": "Cisco",
+   "positionTitle": "Business Operations Analyst (Onsite)",
+   "jobPostUrl": "https://careers.cisco.com/global/en/job/2026987/Business-Operations-Analyst-Onsite",
+   "status": "APPLIED",
+   "date": "2026-10-25",
+   "notes": [
+    "Job ID: 2026987"
+   ]
+  },
+  {
+   "company": "Micron Technology",
+   "positionTitle": "BU Analyst – Catalyst Rotation Program",
+   "jobPostUrl": "https://careers.micron.com/careers/job/44832720?domain=micron.com&hl=en",
+   "status": "INITIAL_CALL",
+   "date": "2026-10-25",
+   "notes": []
+  },
+  {
+   "company": "Hyve Solutions",
+   "positionTitle": "Business Intelligence Data Analyst",
+   "jobPostUrl": "https://synnex.wd5.myworkdayjobs.com/en-US/hyvecareers/job/Business-Intelligence-Data-Analyst_R49569",
+   "status": "GHOSTED",
+   "date": "2026-10-25",
+   "notes": [
+    "Job ID: R49569"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Service NPI",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/technical-program-manager-service-npi--281584",
+   "status": "APPLIED",
+   "date": "2026-10-25",
+   "notes": [
+    "Job ID: 281584"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Associate Program Manager, Bay Area Infra Engineering",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/287667",
+   "status": "OFFER",
+   "date": "2026-10-26",
+   "notes": [
+    "Job ID: 287667"
+   ]
+  },
+  {
+   "company": "1X",
+   "positionTitle": "Materials Planner - Supply Chain Planner",
+   "jobPostUrl": "https://jobs.ashbyhq.com/1x/bdb83ddb-0337-4542-b066-7580e534a60a",
+   "status": "GHOSTED",
+   "date": "2026-10-26",
+   "notes": []
+  },
+  {
+   "company": "OpenAI",
+   "positionTitle": "Procurement Operations Specialist",
+   "jobPostUrl": "https://jobs.ashbyhq.com/openai/c9832989-edc1-4f2f-8a79-8fa29f5623e2",
+   "status": "OFFER",
+   "date": "2026-10-30",
+   "notes": []
+  },
+  {
+   "company": "Rivian",
+   "positionTitle": "Technical Program Manager, Service Parts NPI",
+   "jobPostUrl": null,
+   "status": "PRE_APPLICATION",
+   "date": "2026-10-30",
+   "notes": []
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Service NPI",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/281584?source=LinkedIn&source=LinkedIn",
+   "status": "OFFER",
+   "date": "2026-11-02",
+   "notes": [
+    "Job ID: 281584"
+   ]
+  },
+  {
+   "company": "Pinterest",
+   "positionTitle": "Master's University Grad Data Scientist (USA)",
+   "jobPostUrl": "https://www.pinterestcareers.com/jobs/8140389/masters-university-grad-data-scientist-usa/?gh_src=dv1g0b1&gh_jid=8140389#apply-now",
+   "status": "INITIAL_CALL",
+   "date": "2026-11-02",
+   "notes": []
+  },
+  {
+   "company": "Meta",
+   "positionTitle": "Analytics Business Partner",
+   "jobPostUrl": "https://www.metacareers.com/profile/job_details/4659149980994463/",
+   "status": "INTERVIEW",
+   "date": "2026-11-03",
+   "notes": []
+  },
+  {
+   "company": "Applied Materials",
+   "positionTitle": "Technical Program Manager",
+   "jobPostUrl": "https://careers.appliedmaterials.com/careers/job/790317185928?domain=appliedmaterials.com",
+   "status": "PRE_APPLICATION",
+   "date": "2026-11-06",
+   "notes": [
+    "Job ID: R2622623"
+   ]
+  },
+  {
+   "company": "Archer",
+   "positionTitle": "Configuration and Data Management Specialist",
+   "jobPostUrl": "https://www.linkedin.com/jobs/view/4379150062/",
+   "status": "PRE_APPLICATION",
+   "date": "2026-06-22",
+   "notes": [
+    "Reached out Doe Doe waiting the respond",
+    "Status was blank in spreadsheet"
+   ]
+  },
+  {
+   "company": "Tesla",
+   "positionTitle": "Technical Program Manager, Service NPI",
+   "jobPostUrl": "https://www.tesla.com/careers/search/job/281584",
+   "status": "INITIAL_CALL",
+   "date": "2026-08-29",
+   "notes": [
+    "Job ID: 281584",
+    "Status was blank in spreadsheet"
+   ]
+  }
+ ],
+ "skipped": 0
+}
