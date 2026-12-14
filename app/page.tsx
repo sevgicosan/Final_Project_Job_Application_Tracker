@@ -179,6 +179,18 @@ function toIso(y: number, m: number, d: number) {
   return `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 }
 
+function dayToUtcInstant(date: string, endOfDay: boolean) {
+  const [y, m, d] = date.split("-").map(Number);
+  return endOfDay
+    ? new Date(y, m - 1, d, 23, 59, 59, 999).toISOString()
+    : new Date(y, m - 1, d, 0, 0, 0, 0).toISOString();
+}
+
+function formatDay(iso: string) {
+  const d = new Date(iso);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
 function RangeCalendar({
   range,
   onPick,
@@ -531,10 +543,10 @@ export default function Home() {
     if (filterIndustries.length) params.set("industryIds", filterIndustries.join(","));
     if (filterCompanies.length) params.set("companyIds", filterCompanies.join(","));
     if (filterStatuses.length) params.set("statuses", filterStatuses.join(","));
-    if (createdRange.start) params.set("createdFrom", createdRange.start);
-    if (createdRange.end) params.set("createdTo", createdRange.end);
-    if (updatedRange.start) params.set("updatedFrom", updatedRange.start);
-    if (updatedRange.end) params.set("updatedTo", updatedRange.end);
+    if (createdRange.start) params.set("createdFrom", dayToUtcInstant(createdRange.start, false));
+    if (createdRange.end) params.set("createdTo", dayToUtcInstant(createdRange.end, true));
+    if (updatedRange.start) params.set("updatedFrom", dayToUtcInstant(updatedRange.start, false));
+    if (updatedRange.end) params.set("updatedTo", dayToUtcInstant(updatedRange.end, true));
 
     fetch(`/api/applications?${params.toString()}`, { signal: controller.signal })
       .then((res) => {
@@ -1603,8 +1615,8 @@ export default function Home() {
                       ))}
                     </select>
                   </td>
-                  <td>{a.createdAt.slice(0, 10)}</td>
-                  <td>{a.updatedAt.slice(0, 10)}</td>
+                  <td>{formatDay(a.createdAt)}</td>
+                  <td>{formatDay(a.updatedAt)}</td>
                 </tr>
               ))
             )}
@@ -1752,11 +1764,11 @@ export default function Home() {
               </div>
               <div className={styles.detailItem}>
                 <dt>Created</dt>
-                <dd>{selected.createdAt.slice(0, 10)}</dd>
+                <dd>{formatDay(selected.createdAt)}</dd>
               </div>
               <div className={styles.detailItem}>
                 <dt>Updated</dt>
-                <dd>{selected.updatedAt.slice(0, 10)}</dd>
+                <dd>{formatDay(selected.updatedAt)}</dd>
               </div>
               <div className={styles.detailItem}>
                 <dt>Application</dt>
@@ -2476,7 +2488,7 @@ export default function Home() {
                           ) : (
                             companyDetail.applications.map((a) => (
                               <span key={a.id} className={styles.chip}>
-                                {a.positionTitle} ({a.createdAt.slice(0, 10)})
+                                {a.positionTitle} ({formatDay(a.createdAt)})
                               </span>
                             ))
                           )}
@@ -2539,7 +2551,7 @@ export default function Home() {
                             <li key={a.id}>
                               {a.positionTitle} —{" "}
                               {STATUS_LABELS[a.status as keyof typeof STATUS_LABELS] ?? a.status} (
-                              {a.createdAt.slice(0, 10)})
+                              {formatDay(a.createdAt)})
                             </li>
                           ))}
                         </ul>

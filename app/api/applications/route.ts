@@ -23,27 +23,48 @@ function parseIds(value: string | null): number[] {
     .filter((n) => Number.isInteger(n) && n > 0);
 }
 
-function parseDate(value: string | null): Date | undefined {
-  if (!value || !/^(\d{4})-(\d{2})-(\d{2})$/.test(value)) return undefined;
+const ISO_DAY = /^(\d{4})-(\d{2})-(\d{2})$/;
+const ISO_INSTANT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d{1,3})?Z$/;
+
+function parseDay(value: string): Date | undefined {
+  const m = value.match(ISO_DAY);
+  if (!m) return undefined;
   const d = new Date(`${value}T00:00:00.000Z`);
-  const [, y, m, day] = value.match(/^(\d{4})-(\d{2})-(\d{2})$/)!;
   if (
     Number.isNaN(d.getTime()) ||
-    d.getUTCFullYear() !== Number(y) ||
-    d.getUTCMonth() + 1 !== Number(m) ||
-    d.getUTCDate() !== Number(day)
+    d.getUTCFullYear() !== Number(m[1]) ||
+    d.getUTCMonth() + 1 !== Number(m[2]) ||
+    d.getUTCDate() !== Number(m[3])
   ) {
     return undefined;
   }
   return d;
 }
 
+function parseBoundary(value: string | null, endOfDay: boolean): Date | undefined {
+  if (!value) return undefined;
+  if (ISO_INSTANT.test(value)) {
+    const d = new Date(value);
+    return Number.isNaN(d.getTime()) ? undefined : d;
+  }
+  const day = parseDay(value);
+  if (!day) return undefined;
+  if (endOfDay) day.setUTCHours(23, 59, 59, 999);
+  return day;
+}
+
 function firstInvalidDateParam(sp: URLSearchParams): string | null {
-  for (const name of ["createdFrom", "createdTo", "updatedFrom", "updatedTo"]) {
+  const names: Array<[string, boolean]> = [
+    ["createdFrom", false],
+    ["createdTo", true],
+    ["updatedFrom", false],
+    ["updatedTo", true],
+  ];
+  for (const [name, endOfDay] of names) {
     const value = sp.get(name);
     if (value === null) continue;
-    if (!parseDate(value)) {
-      return `Invalid date for "${name}": use a valid YYYY-MM-DD calendar date`;
+    if (!parseBoundary(value, endOfDay)) {
+      return `Invalid date for "${name}": use YYYY-MM-DD or a full ISO timestamp`;
     }
   }
   return null;
@@ -51,13 +72,10 @@ function firstInvalidDateParam(sp: URLSearchParams): string | null {
 
 function dateRange(from: string | null, to: string | null): Prisma.DateTimeFilter | undefined {
   const filter: Prisma.DateTimeFilter = {};
-  const fromDate = parseDate(from);
+  const fromDate = parseBoundary(from, false);
   if (fromDate) filter.gte = fromDate;
-  if (parseDate(to)) {
-    const toDate = new Date(`${to}T00:00:00.000Z`);
-    toDate.setUTCHours(23, 59, 59, 999);
-    filter.lte = toDate;
-  }
+  const toDate = parseBoundary(to, true);
+  if (toDate) filter.lte = toDate;
   return Object.keys(filter).length ? filter : undefined;
 }
 
