@@ -104,7 +104,7 @@ The client (browser) talks to the Next.js server inside the `app` container; API
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/sevgicosan/Final_Project_Job_Application_Tracker_Public.git
+git clone https://github.com/sevgicosan/Final_Project_Job_Application_Tracker.git
 cd Final_Project_Job_Application_Tracker
 
 # 2. Install dependencies
