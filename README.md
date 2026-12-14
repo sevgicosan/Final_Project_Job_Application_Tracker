@@ -123,6 +123,18 @@ The database persists its data in the `postgres_data` Docker volume, so your tra
 
 Host ports are **3001** (app) and **5433** (PostgreSQL) to avoid clashing with common local defaults.
 
+### Database migrations & seeding
+
+```bash
+# Apply migrations (creates the schema on first run)
+npx prisma migrate dev
+
+# Seed the database from prisma/seed-data.json
+npx prisma db seed
+```
+
+Seeding is idempotent — applications are matched by company + position + creation date, so re-running never duplicates rows.
+
 ## Environment variables
 
 All credentials and connection settings are provided through environment variables — there is no other configuration file.
@@ -174,18 +186,6 @@ All data lives in the `postgres_data` named volume, so a normal stop/start keeps
 4. Re-open `http://localhost:3001` — the 280 Earth application (and every other row, note, company and industry) is still there and the header count is unchanged.
 
 Only `docker compose down -v` (or deleting the volume) erases data — see the warning in **Environment variables** above.
-
-## Database migrations & seeding
-
-```bash
-# Apply migrations (creates the schema on first run)
-npx prisma migrate dev
-
-# Seed the database from prisma/seed-data.json
-npx prisma db seed
-```
-
-Seeding is idempotent — applications are matched by company + position + creation date, so re-running never duplicates rows.
 
 ## Open the app
 
